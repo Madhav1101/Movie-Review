@@ -28,15 +28,11 @@ Make sure you have the following installed:
  ### ----------- To Local run on your own System -------------
 
 ---
-
----
 ###  Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/Madhav1101/Movie-Review.git
 ```
----
-
 ---
 
 ### Step 2: Setup Backend
@@ -48,8 +44,6 @@ Navigate to the backend data folder:
 Insert movies.json data into the RDM collection of the MReview database.
 
 ---
-
----
 ### Step 3 : Run Spring boot Application 
 ```bash 
 mvn spring-boot:run
@@ -57,7 +51,6 @@ mvn spring-boot:run
 ### OR
 GUI based Run the Spring boot Application.
 
----
 
 ---
 ### Step 4: Setup Frontend
